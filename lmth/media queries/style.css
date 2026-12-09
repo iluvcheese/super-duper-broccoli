@@ -1,0 +1,33 @@
+p{
+    text-align: center;
+    margin-top: 300px;
+}
+h2{
+    text-align: center; 
+}
+@media screen and (min-width: 576px){
+    body{
+        background-color: steelblue;
+    }
+}
+@media screen and (min-width: 768px){
+    body{
+        background-color: rgb(29, 86, 3);
+    }
+}
+@media screen and (min-width: 992px){
+    body{
+        background-color: rgb(67, 36, 1);
+    }
+}
+@media screen and (min-width: 992px){
+    body{
+        background-color: rgb(56, 98, 234)
+    }
+}
+
+
+/* Mobile  -> 576px
+Tablet  -> 768px
+Laptop  -> 992px
+Desktop -> 1200px */
